@@ -10,7 +10,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-121631/icon/d9cc661f648e2ba097c3bcf8433389c2033d164a01beb9d2ac4e4bd4ccfb8080?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 2
+  "rank": 2,
+  "low_ads": false
  },
  {
   "id": "deadly-descent",
@@ -23,7 +24,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-44/icon/46bc7f6a80a55b33244d81f0f6a660a619efa33ebdaec06e2299a0e2d40785e4?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 5
+  "rank": 5,
+  "low_ads": true
  },
  {
   "id": "hidden-object-clues-and-mysteries",
@@ -36,7 +38,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-99671/icon/bdfd60d3d7f79219244f36d82f5cdbe343dc93ae36c5c6c14acc53741390637a?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 6
+  "rank": 6,
+  "low_ads": false
  },
  {
   "id": "good-sort-master",
@@ -49,7 +52,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-46/icon/c0a46a5e5ca0f818973da4fe340b68b9ab6d9cce73ea4babad9e167ef9393bd0?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 7
+  "rank": 7,
+  "low_ads": false
  },
  {
   "id": "hidden-object-street-of-secrets",
@@ -62,7 +66,8 @@
   "icon": "https://static.playgama.com/p-img/pg/hidden-object-street-of-secrets/icon/2a108879f486489894de1c7ecbbdbdda?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 12
+  "rank": 12,
+  "low_ads": false
  },
  {
   "id": "numicolor",
@@ -75,7 +80,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/65b3fb657d4e4e5a9c1b265141970bcf?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 14
+  "rank": 14,
+  "low_ads": true
  },
  {
   "id": "rivals-fps-online-shooter",
@@ -88,7 +94,8 @@
   "icon": "https://static.playgama.com/p-img/pg/rivals-fps-online-shooter/icon/0d5ef6af771b445685c78000fc32a36e?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 15
+  "rank": 15,
+  "low_ads": false
  },
  {
   "id": "age-of-heroes",
@@ -101,7 +108,8 @@
   "icon": "https://static.playgama.com/p-img/pg/age-of-heroes/icon/cc3d6b873852451a94931332e45e20a9?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 16
+  "rank": 16,
+  "low_ads": false
  },
  {
   "id": "aod--art-of-defense",
@@ -114,7 +122,8 @@
   "icon": "https://static.playgama.com/p-img/pg/aod--art-of-defense/icon/01ed7544e47a43fc9daffd45b0d23c26?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 17
+  "rank": 17,
+  "low_ads": false
  },
  {
   "id": "hedgies",
@@ -127,7 +136,8 @@
   "icon": "https://static.playgama.com/p-img/pg/hedgies/icon/ce0d70a2737746eeaf60c56208b1f4ab?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 18
+  "rank": 18,
+  "low_ads": false
  },
  {
   "id": "soccer-random",
@@ -140,7 +150,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-122769/icon/a1d3e6a8f7c0fa60a4416c509a65334ca1cd8802c4401684c1bca13de6464c3a?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 19
+  "rank": 19,
+  "low_ads": false
  },
  {
   "id": "nuts-puzzle-sort-by-color",
@@ -153,7 +164,8 @@
   "icon": "https://static.playgama.com/p-img/pg/nuts-puzzle-sort-by-color/icon/e5ff5a52e7d94ef188546cedbac10676?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 24
+  "rank": 24,
+  "low_ads": false
  },
  {
   "id": "bubble-shooter-tap--pop",
@@ -166,7 +178,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-99633/icon/f60c12b3907bf809711d367af4587ae591e86b2476d27e281846825eeb8999ee?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 27
+  "rank": 27,
+  "low_ads": false
  },
  {
   "id": "basketball-stars",
@@ -179,7 +192,8 @@
   "icon": "https://static.playgama.com/p-img/pg/basketball-stars/icon/d2df0e57e80e4bfea7a40a7d6589d81c?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 28
+  "rank": 28,
+  "low_ads": false
  },
  {
   "id": "moto-x3m",
@@ -192,7 +206,8 @@
   "icon": "https://static.playgama.com/p-img/pg/moto-x3m/icon/c65bb58f726d4e538f3202f12675cc71?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 29
+  "rank": 29,
+  "low_ads": false
  },
  {
   "id": "barry-prison-parkour-escape",
@@ -205,7 +220,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-97550/icon/42200bd88685b2f98950c2a75f2d9e8a86ae6fa316faba6cf1e70044dae0658a?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 30
+  "rank": 30,
+  "low_ads": true
  },
  {
   "id": "hidden-objects-island-secrets",
@@ -218,7 +234,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-116495/icon/9ef3e301a5e25df7f4c3644e617e4b422578f116b29792c45ebebd2d089bcfc3?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 30
+  "rank": 30,
+  "low_ads": false
  },
  {
   "id": "super-realistic-ragdoll",
@@ -231,7 +248,8 @@
   "icon": "https://static.playgama.com/p-img/pg/super-realistic-ragdoll/icon/f5d3d3da5cb84b27b6e4fa752faca13d?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 32
+  "rank": 32,
+  "low_ads": false
  },
  {
   "id": "2-minute-football-qb-legend",
@@ -244,7 +262,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/3c3732bfda464e64bf6e24fb50e9e1a9?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 33
+  "rank": 33,
+  "low_ads": false
  },
  {
   "id": "obby-throw-food-for-pets",
@@ -257,7 +276,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/d06bc963668e46fe8701ddd3e01d1092?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 34
+  "rank": 34,
+  "low_ads": false
  },
  {
   "id": "mahjong-puzzle-tile-match",
@@ -270,7 +290,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-122429/icon/031bc54c6760723aa19c1a3a369469e701f5b2b11aeccc67ed6793fa686617bc?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 36
+  "rank": 36,
+  "low_ads": false
  },
  {
   "id": "basket-random",
@@ -283,7 +304,8 @@
   "icon": "https://static.playgama.com/p-img/pg/basket-random/icon/5e177b56e0034c8cb50398a710a86568?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 37
+  "rank": 37,
+  "low_ads": false
  },
  {
   "id": "word-finder",
@@ -296,7 +318,8 @@
   "icon": "https://static.playgama.com/p-img/pg/word-finder/icon/f9f24184faad4da2a268bed307505737?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 38
+  "rank": 38,
+  "low_ads": false
  },
  {
   "id": "obby-eggs-grab-escape",
@@ -309,7 +332,8 @@
   "icon": "https://static.playgama.com/p-img/pg/obby-eggs-grab-escape/icon/995c1f3c94414813b20855293db80fff?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 39
+  "rank": 39,
+  "low_ads": false
  },
  {
   "id": "build-an-aquapark",
@@ -322,7 +346,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/a7b0b53fd862425fb76911b361c1bf18?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 40
+  "rank": 40,
+  "low_ads": false
  },
  {
   "id": "fruit-merge-playgama",
@@ -335,7 +360,8 @@
   "icon": "https://static.playgama.com/p-img/pg/fruit-merge-playgama/icon/7221e2b5dcd647ce9660bdf79c8133bd?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 41
+  "rank": 41,
+  "low_ads": false
  },
  {
   "id": "mahjong-unlimited",
@@ -348,7 +374,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-117101/icon/28774e17ec529d5376b60f16016adc8f46f410c572a7b5bf8c3b8f6a52364608?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 42
+  "rank": 42,
+  "low_ads": false
  },
  {
   "id": "1-black-slime-evolution",
@@ -361,7 +388,8 @@
   "icon": "https://static.playgama.com/p-img/pg/1-black-slime-evolution/icon/8360dd07e2b4484dbcf1e46f7533cf52?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 44
+  "rank": 44,
+  "low_ads": false
  },
  {
   "id": "hazmob-fps-online-shooter",
@@ -374,7 +402,8 @@
   "icon": "https://static.playgama.com/p-img/pg/hazmob-fps-online-shooter/icon/ee2ef33081624f1eab03827b6f212bb6?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 45
+  "rank": 45,
+  "low_ads": false
  },
  {
   "id": "arrow-exit-puzzle",
@@ -387,7 +416,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/f5ffdc0eaff74cafbc95e2fcfd21eb02?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 47
+  "rank": 47,
+  "low_ads": false
  },
  {
   "id": "find-the-frog--hidden-objects",
@@ -400,7 +430,8 @@
   "icon": "https://static.playgama.com/p-img/pg/find-the-frog--hidden-objects/icon/96bb7ca516e7433783929a40085e136a?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 48
+  "rank": 48,
+  "low_ads": false
  },
  {
   "id": "playground-man-ragdoll-show",
@@ -413,7 +444,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-98048/icon/ccb5feded06289f23b2bda5d53601e52ff1ae9476393bbc4c68f8464bd1fc2ed?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 50
+  "rank": 50,
+  "low_ads": false
  },
  {
   "id": "epic-sword-battle-fight-in-the-ragdoll-arena",
@@ -426,7 +458,8 @@
   "icon": "https://static.playgama.com/p-img/pg/epic-sword-battle-fight-in-the-ragdoll-arena/icon/48222c3db2244f9d841dab314c649212?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 52
+  "rank": 52,
+  "low_ads": false
  },
  {
   "id": "favorite-puzzles",
@@ -439,7 +472,8 @@
   "icon": "https://static.playgama.com/p-img/pg/favorite-puzzles/icon/5f1b33d03f3e41d580e18058ea428e49?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 53
+  "rank": 53,
+  "low_ads": false
  },
  {
   "id": "golf-orbit",
@@ -452,7 +486,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-117406/icon/74f1da783d9e4cd8917a6d359a1f33f4769f6268f9b9fe752835fe229380c500?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 54
+  "rank": 54,
+  "low_ads": false
  },
  {
   "id": "sorter-ragdoll-playground-shooter",
@@ -465,7 +500,8 @@
   "icon": "https://static.playgama.com/p-img/pg/sorter-ragdoll-playground-shooter/icon/4e1c616bfad049e8b42de03930e45700?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 56
+  "rank": 56,
+  "low_ads": false
  },
  {
   "id": "ninja-vs-ragdolls-sharp-knife-throw",
@@ -478,7 +514,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-120473/icon/328641bd2366ff683dc5ee1596fe7b2206c7b4aa743e4fc66253d39cb33ef051?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 58
+  "rank": 58,
+  "low_ads": false
  },
  {
   "id": "block-blast-master",
@@ -491,7 +528,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/27b03eb181984b5da6e73df18ca06e95?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 59
+  "rank": 59,
+  "low_ads": true
  },
  {
   "id": "bubble-blast",
@@ -504,7 +542,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-72/icon/f90c9f98386558445fe7943cdc25fb32e4ff996f2770e2103f21fc6af5663dcc?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 60
+  "rank": 60,
+  "low_ads": false
  },
  {
   "id": "color-sort-puzzle-milk-tea-sorting",
@@ -517,7 +556,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/ba9fdab885374ef98f35eafa385f3749?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 61
+  "rank": 61,
+  "low_ads": false
  },
  {
   "id": "avocado-yard-ragdoll-sandbox",
@@ -530,7 +570,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/05afe05849bd427bac9b1ad40a17806a?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 62
+  "rank": 62,
+  "low_ads": false
  },
  {
   "id": "mr-racer-car-racing",
@@ -543,7 +584,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-90490/icon/1e73c6b9b06c3586f6c0199519bfdbf7c8a5b8c2da8fbb4a225a9d4d287f6cc2?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 64
+  "rank": 64,
+  "low_ads": true
  },
  {
   "id": "1-speed-escape-prison",
@@ -556,7 +598,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-122192/icon/248e3f4537e31c30d2ad784c8a429c1285310c885670d890a8b3955233236cc9?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 65
+  "rank": 65,
+  "low_ads": false
  },
  {
   "id": "dead-land-survival",
@@ -569,7 +612,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/eea30f5c05e84c5d959400b98de18106?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 66
+  "rank": 66,
+  "low_ads": false
  },
  {
   "id": "coloring-book--color-by-number",
@@ -582,7 +626,8 @@
   "icon": "https://static.playgama.com/p-img/pg/coloring-book-color-by-number/icon/b71b5d4b7e8b4a22b82b5e750a4b0a34?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 67
+  "rank": 67,
+  "low_ads": false
  },
  {
   "id": "car-destruction-king",
@@ -595,7 +640,8 @@
   "icon": "https://static.playgama.com/p-img/pg/car-destruction-king/icon/7c3dafed564a4a4b866d1eba937d92e0?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 68
+  "rank": 68,
+  "low_ads": false
  },
  {
   "id": "word-cross",
@@ -608,7 +654,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-117810/icon/c66d922a8e0f4ee1cc78f3d3845cf67a5936d980295a04af88b71c094d87dc5c?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 68
+  "rank": 68,
+  "low_ads": false
  },
  {
   "id": "word-search-hidden-words",
@@ -621,7 +668,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-111290/icon/54767ab41f9c3195715fbb4113bfda26e3cc86331cc74d1e0c0d455157e0ffd7?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 69
+  "rank": 69,
+  "low_ads": false
  },
  {
   "id": "jewel-coloring-crystal-sorting",
@@ -634,7 +682,8 @@
   "icon": "https://static.playgama.com/p-img/pg/jewel-coloring-crystal-sorting/icon/49af654214c6403b8a3fbee4f0e58dd4?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 70
+  "rank": 70,
+  "low_ads": false
  },
  {
   "id": "solitaire-the-collection",
@@ -647,7 +696,8 @@
   "icon": "https://static.playgama.com/p-img/pg/solitaire-the-collection/icon/2c7b1176c3ca40019583c9ffe6d94c6e?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 71
+  "rank": 71,
+  "low_ads": false
  },
  {
   "id": "hidden-object-my-hotel",
@@ -660,7 +710,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-109352/icon/a6b9915886a795de6a12ea045ae44350672228c3efe5081d717873e61255c837?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 73
+  "rank": 73,
+  "low_ads": false
  },
  {
   "id": "hide-and-snipe",
@@ -673,7 +724,8 @@
   "icon": "https://static.playgama.com/p-img/pg/hide-and-snipe/icon/4852671f20a043be807f7bc0c361182c?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 75
+  "rank": 75,
+  "low_ads": false
  },
  {
   "id": "web-shoot-1",
@@ -686,7 +738,8 @@
   "icon": "https://static.playgama.com/p-img/pg/web-shoot-1/icon/9be65f191d1543f09f7fc47bdb5c667a?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 77
+  "rank": 77,
+  "low_ads": false
  },
  {
   "id": "snake-2048-64be-1",
@@ -699,7 +752,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-86383/icon/67bcda82b14998c7978bbcca1e2ee5ea5fb5574ab5e009b23c4a2787bf34ac17?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 79
+  "rank": 79,
+  "low_ads": true
  },
  {
   "id": "escape-school-duel",
@@ -712,7 +766,8 @@
   "icon": "https://static.playgama.com/p-img/pg/escape-school-duel/icon/249dbf356b7042dc87d135d9988bbbce?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 81
+  "rank": 81,
+  "low_ads": false
  },
  {
   "id": "cozy-jigsaw-puzzles",
@@ -725,7 +780,8 @@
   "icon": "https://static.playgama.com/p-img/pg/cozy-jigsaw-puzzles/icon/8fb9d319d4f04747a067881b47f1b17a?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 84
+  "rank": 84,
+  "low_ads": false
  },
  {
   "id": "age-of-tanks-warriors-td-war",
@@ -738,7 +794,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-106324/icon/99eb1cddd7885f2031a9d560b5e366847b85408438ff4e3908ee9060d611f7d2?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 86
+  "rank": 86,
+  "low_ads": false
  },
  {
   "id": "ragdoll-racing-extreme-downhill",
@@ -751,7 +808,8 @@
   "icon": "https://static.playgama.com/p-img/pg/ragdoll-racing-extreme-downhill/icon/b62c32492a7b42299225c0273ca47299?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 86
+  "rank": 86,
+  "low_ads": false
  },
  {
   "id": "gym-simulator-online-escape",
@@ -764,7 +822,8 @@
   "icon": "https://static.playgama.com/p-img/pg/gym-simulator-online-escape/icon/3283b10db04241fbaa480f0aa9160a22?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 87
+  "rank": 87,
+  "low_ads": false
  },
  {
   "id": "slowmo-sniper",
@@ -777,7 +836,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/b0145683bbb54a9fb353bca1ca43356d?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 88
+  "rank": 88,
+  "low_ads": false
  },
  {
   "id": "vega-mix-2-adventure",
@@ -790,7 +850,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-112864/icon/4ff6ded33f9f4f9f1c4dc9926e34121c7400a52408f4bec7d0a0f9568f4cc6ce?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 90
+  "rank": 90,
+  "low_ads": false
  },
  {
   "id": "ball-sort-puzzle",
@@ -803,7 +864,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-115950/icon/5136df4023442fd9b086bbd85b4aa70cb5309b5056cea51177e7a3f7efc02a14?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 91
+  "rank": 91,
+  "low_ads": false
  },
  {
   "id": "block-blast-2048",
@@ -816,7 +878,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-118589/icon/16a0c792b9cb45b247e7b1abe67c1f305883ef4dac428dd4d4a3f1f1bebb2d4b?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 94
+  "rank": 94,
+  "low_ads": false
  },
  {
   "id": "stickman-kombat-2d",
@@ -829,7 +892,8 @@
   "icon": "https://static.playgama.com/p-img/pg/stickman-kombat-2d/icon/5524d8055e054f909166c935c620afb3?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 94
+  "rank": 94,
+  "low_ads": true
  },
  {
   "id": "sudoku-online",
@@ -842,7 +906,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/5da6d80614114d65b5dd81d61df948e4?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 95
+  "rank": 95,
+  "low_ads": false
  },
  {
   "id": "tap-3d-wood-block-away",
@@ -855,7 +920,8 @@
   "icon": "https://static.playgama.com/p-img/pg/tap-3d-wood-block-away/icon/c2a375f0c6b94420b2b958e797079762?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 96
+  "rank": 96,
+  "low_ads": false
  },
  {
   "id": "obby-1-digging-power-per-click",
@@ -868,7 +934,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/53d23eb50b0e441a9fc93064a31f89ca?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 96
+  "rank": 96,
+  "low_ads": false
  },
  {
   "id": "arrow-cube-3d",
@@ -881,7 +948,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-122869/icon/4a21c71cd493cac38f5a3ceb13ef03b8f290f256d195cc1b4fd569221700a9c0?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 98
+  "rank": 98,
+  "low_ads": false
  },
  {
   "id": "screw-sort-3d",
@@ -894,7 +962,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/dbfd0623bfb94eb6a538eddeb3271364?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 100
+  "rank": 100,
+  "low_ads": false
  },
  {
   "id": "jelly-sandbox-playground",
@@ -907,7 +976,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/5762efb5fb444f10b9829f5eb74b4f64?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 103
+  "rank": 103,
+  "low_ads": false
  },
  {
   "id": "bus-escape-clear-jam",
@@ -920,7 +990,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-121511/icon/777a28f85bcc52364877151e609ff269bddbe90e8009831bd2b7904380f5511a?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 104
+  "rank": 104,
+  "low_ads": false
  },
  {
   "id": "solitaire-crime-stories",
@@ -933,7 +1004,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-86446/icon/ebdb9bf8b49f0abc3193704931c6a4eb83b13171389d2d63e6b590484550b788?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 105
+  "rank": 105,
+  "low_ads": false
  },
  {
   "id": "sky-stunt-races",
@@ -946,7 +1018,8 @@
   "icon": "https://static.playgama.com/p-img/pg/sky-stunt-races/icon/04af6cc31e9b4eaf93b012424974586b?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 107
+  "rank": 107,
+  "low_ads": false
  },
  {
   "id": "city-bus-simulator-driving-games",
@@ -959,7 +1032,8 @@
   "icon": "https://static.playgama.com/p-img/pg/city-bus-simulator-driving-games/icon/ddfeac1f3d1149df816cf95f46f276b9?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 107
+  "rank": 107,
+  "low_ads": false
  },
  {
   "id": "bikeburg",
@@ -972,7 +1046,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/ad59f939033a4819aa3d3ff94c03113a?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 109
+  "rank": 109,
+  "low_ads": false
  },
  {
   "id": "click-click-clicker-playgama",
@@ -985,7 +1060,8 @@
   "icon": "https://static.playgama.com/p-img/pg/preview/4083c58da2634ef3b3527985a4f29c82?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 112
+  "rank": 112,
+  "low_ads": false
  },
  {
   "id": "flying-robot-transform-car-games",
@@ -998,7 +1074,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/67bf55727fd14fa5a647b52bc2c16886?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 113
+  "rank": 113,
+  "low_ads": false
  },
  {
   "id": "wood-blocks-jam",
@@ -1011,7 +1088,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-109579/icon/9c6466db157eee8d8f6794f3d332f7be103d3f7dc666098ef7a6b57788002353?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 114
+  "rank": 114,
+  "low_ads": false
  },
  {
   "id": "hidden-objects-island",
@@ -1024,7 +1102,8 @@
   "icon": "https://static.playgama.com/p-img/pg/hidden-objects-island/icon/c0fb39a37f7440e4a4e745b6e8d877c5?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 115
+  "rank": 115,
+  "low_ads": false
  },
  {
   "id": "yarn-fever-unravel-puzzle",
@@ -1037,7 +1116,8 @@
   "icon": "https://static.playgama.com/p-img/pg/yarn-fever-unravel-puzzle/icon/438436b6e105491ab4bfdbb521d57f64?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 117
+  "rank": 117,
+  "low_ads": false
  },
  {
   "id": "solar-smash",
@@ -1050,7 +1130,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-121242/icon/78f9de1f897c5e590d118af9d6ae85124738bfc499c3bbf15340909441794abb?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 118
+  "rank": 118,
+  "low_ads": false
  },
  {
   "id": "stick-fight-arena",
@@ -1063,7 +1144,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/9714d45dc0f94574a412203cda84867c?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 120
+  "rank": 120,
+  "low_ads": false
  },
  {
   "id": "mahjong-tile-club",
@@ -1076,7 +1158,8 @@
   "icon": "https://static.playgama.com/p-img/pg/mahjong-tile-club/icon/8e78a2efbd0d45819854d28c648717b2?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 122
+  "rank": 122,
+  "low_ads": false
  },
  {
   "id": "screw-match",
@@ -1089,7 +1172,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-111955/icon/770d0da388eb5e5e3348ec239459ee4c9a6a6db87e6b92affc438dab0b863000?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 124
+  "rank": 124,
+  "low_ads": false
  },
  {
   "id": "survive-the-disasters-obby",
@@ -1102,7 +1186,8 @@
   "icon": "https://static.playgama.com/p-img/pg/survive-the-disasters-obby/icon/583ac5c11bbd41d793e0a3143f8507ab?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 127
+  "rank": 127,
+  "low_ads": false
  },
  {
   "id": "cozy-coloring",
@@ -1115,7 +1200,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-122319/icon/6518dffc66f8c7e50c041c6dbf69fd157caa243341f512528947d6be25156954?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 128
+  "rank": 128,
+  "low_ads": false
  },
  {
   "id": "4-colors",
@@ -1128,7 +1214,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-92819/icon/c97d0d7d18d2adcd12ee5a75e0bd130fb7d37f952d9c20b1a6aad6db1f531c11?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 129
+  "rank": 129,
+  "low_ads": false
  },
  {
   "id": "eat-blobs-simulator",
@@ -1141,7 +1228,8 @@
   "icon": "https://static.playgama.com/p-img/pg/eat-blobs-simulator/icon/f9aaebef277b4aa7bf66874640bf2190?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 130
+  "rank": 130,
+  "low_ads": false
  },
  {
   "id": "traffic-rush-online",
@@ -1154,7 +1242,8 @@
   "icon": "https://static.playgama.com/p-img/pg/traffic-rush-online/icon/f83b2c9d897d444e8f3b47b2a2a01fa7?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 131
+  "rank": 131,
+  "low_ads": false
  },
  {
   "id": "color-pixels-coloring-by-numbers",
@@ -1167,7 +1256,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-94837/icon/a7cbcd0f6be49246b824a7d2dbfbe8fd170cb9edd0c69b8488f6aba6ce3bde7e?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 135
+  "rank": 135,
+  "low_ads": false
  },
  {
   "id": "arrows-out",
@@ -1180,7 +1270,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-119381/icon/c40f505e85793cc4670bd834e79751017ba8c326c47f21e7ce2f76f32d90f815?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 138
+  "rank": 138,
+  "low_ads": false
  },
  {
   "id": "smash-and-steal-an-egg",
@@ -1193,7 +1284,8 @@
   "icon": "https://static.playgama.com/p-img/pg/smash-and-steal-an-egg/icon/ad1fdba450414fe28f618f1a410ac5ea?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 139
+  "rank": 139,
+  "low_ads": false
  },
  {
   "id": "emerland-solitaire",
@@ -1206,7 +1298,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-64022/icon/7ba0535734efe11b2baad2d1fc45179e169d4608f7945bb3fdb9f79672d65c8c?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 140
+  "rank": 140,
+  "low_ads": false
  },
  {
   "id": "mahjong-3",
@@ -1219,7 +1312,8 @@
   "icon": "https://static.playgama.com/p-img/pg/mahjong-3/icon/c47f931a61924915a832bced07dbbdf5?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 142
+  "rank": 142,
+  "low_ads": false
  },
  {
   "id": "steal-an-egg-3d",
@@ -1232,7 +1326,8 @@
   "icon": "https://static.playgama.com/p-img/pg/steal-an-egg-3d/icon/691a310345be4c3ca54e5a7cfb9b1f97?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 144
+  "rank": 144,
+  "low_ads": false
  },
  {
   "id": "bubble-pop-fairyland",
@@ -1245,7 +1340,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-116494/icon/333f6e0597f4c7ffbd069de644a2b92b604b2196845787ddaaf0934aa7a54458?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 145
+  "rank": 145,
+  "low_ads": false
  },
  {
   "id": "solitaire-",
@@ -1258,7 +1354,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/9c9d85d07d6b41f6a5a1afaf9e49d77c?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 147
+  "rank": 147,
+  "low_ads": false
  },
  {
   "id": "your-obby-escape",
@@ -1271,7 +1368,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/eb3d6b29d39f430e80914384b79e845d?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 149
+  "rank": 149,
+  "low_ads": false
  },
  {
   "id": "sudoku",
@@ -1284,7 +1382,8 @@
   "icon": "https://static.playgama.com/p-img/pg/sudoku/icon/26f3a17975e8402089af2b1ff68fb763?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 151
+  "rank": 151,
+  "low_ads": false
  },
  {
   "id": "tile-valley",
@@ -1297,7 +1396,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-117445/icon/80ee9240fab549e25d48af7a64e32e5678938228d2613bc63cddd072b258ba4c?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 152
+  "rank": 152,
+  "low_ads": false
  },
  {
   "id": "club-guard",
@@ -1310,7 +1410,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-113706/icon/8742b920228f9e2545b8929fd025158bb4233e35665f1d1d70d5b044a027fcef?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 155
+  "rank": 155,
+  "low_ads": false
  },
  {
   "id": "math-crosswords",
@@ -1323,7 +1424,8 @@
   "icon": "https://static.playgama.com/p-img/pg/math-crosswords/icon/c0561a51ac8a4a15bb50662f9616cf71?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 156
+  "rank": 156,
+  "low_ads": false
  },
  {
   "id": "obby-minigames-vs-1000",
@@ -1336,7 +1438,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/3671c8d3bb9a478cad9b3b2a3d94de20?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 160
+  "rank": 160,
+  "low_ads": false
  },
  {
   "id": "ragdoll-crashtest-throw-and-break",
@@ -1349,7 +1452,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-86415/icon/358a6b7b9f5f50618ef4275042fd4fe76ad5a44dc22336f62897db58aed769a7?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 161
+  "rank": 161,
+  "low_ads": false
  },
  {
   "id": "beam-drive-car-crash-test-simulator",
@@ -1362,7 +1466,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-86496/icon/8a5cdc1f71a39a24a8f5d6009363d930417b66e632d28d20541b803c786cd062?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 162
+  "rank": 162,
+  "low_ads": false
  },
  {
   "id": "bus-parking-out",
@@ -1375,7 +1480,8 @@
   "icon": "https://static.playgama.com/p-img/pg/bus-parking-out/icon/89ee97a385724340a8dd84d189552e56?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 163
+  "rank": 163,
+  "low_ads": false
  },
  {
   "id": "arrows-cube",
@@ -1388,7 +1494,8 @@
   "icon": "https://static.playgama.com/p-img/pg/arrows-cube/icon/27f2e80a24484770abd814a50dcdb9cc?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 164
+  "rank": 164,
+  "low_ads": false
  },
  {
   "id": "bubble-pop-legend",
@@ -1401,7 +1508,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-117896/icon/64d32ed585debfbfbac8b499267e770227f42de8840f7e2610eb8353dfebf25e?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 166
+  "rank": 166,
+  "low_ads": false
  },
  {
   "id": "jewel-magic",
@@ -1414,7 +1522,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-112605/icon/4749cfcf3a72b38b99f57173592b370fb9097a0d5d25b850e5a9b56b03355550?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 167
+  "rank": 167,
+  "low_ads": false
  },
  {
   "id": "sky-wars-battle-of-the-islands",
@@ -1427,7 +1536,8 @@
   "icon": "https://static.playgama.com/p-img/pg/sky-wars-battle-of-the-islands/icon/4961b7ca3a4b4615ab9f84fdf5d62b70?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 168
+  "rank": 168,
+  "low_ads": false
  },
  {
   "id": "tile-pair-jam-mahjong-master",
@@ -1440,7 +1550,8 @@
   "icon": "https://static.playgama.com/p-img/pg/tile-pair-jam-mahjong-master/icon/530b3002af3542ff8f4bb238bd065aec?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 168
+  "rank": 168,
+  "low_ads": false
  },
  {
   "id": "word-solitaire",
@@ -1453,7 +1564,8 @@
   "icon": "https://static.playgama.com/p-img/pg/word-solitaire/icon/e7b29810e0c347c9bf659d853ab8c3da?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 170
+  "rank": 170,
+  "low_ads": false
  },
  {
   "id": "hidden-objects-home-sweet-home",
@@ -1466,7 +1578,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-109142/icon/381c1a532bb0205d1c9dab3719479accc98d5a23a337da5d4a931f1a25085d05?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 174
+  "rank": 174,
+  "low_ads": false
  },
  {
   "id": "obby-minigames",
@@ -1479,7 +1592,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/11d2a564022d4280909004d0ee038732?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 175
+  "rank": 175,
+  "low_ads": false
  },
  {
   "id": "fun-ragdoll-challenge-mini-games-collection",
@@ -1492,7 +1606,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-119970/icon/cd474b3c4c684c7eacca61b3c63a5bd50e72ea2b5f0df8fe06d338b937cdb48d?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 175
+  "rank": 175,
+  "low_ads": false
  },
  {
   "id": "my-castle-merge--story",
@@ -1505,7 +1620,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/a46d46310acd4172b631538f83fd2d42?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 176
+  "rank": 176,
+  "low_ads": false
  },
  {
   "id": "drive-quest",
@@ -1518,7 +1634,8 @@
   "icon": "https://static.playgama.com/p-img/pg/drive-quest/icon/addbb6be867c4030931d6c57505fa0f2?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 179
+  "rank": 179,
+  "low_ads": true
  },
  {
   "id": "arrows-escape--tap-puzzle",
@@ -1531,7 +1648,8 @@
   "icon": "https://static.playgama.com/p-img/pg/arrows-escape-tap-puzzle/icon/f1b3c8d0d1e04d6f9eabfadb7eb05082?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 180
+  "rank": 180,
+  "low_ads": false
  },
  {
   "id": "eon-planet-evolution",
@@ -1544,7 +1662,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/f4b0b44649b24f7794d8d1363756de53?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 183
+  "rank": 183,
+  "low_ads": false
  },
  {
   "id": "robby-escape-the-rooms",
@@ -1557,7 +1676,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-123024/icon/47dba11f403ca30227bb608848a15155dda8ece7cefc4b8ec0efd899ad0e1303?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 185
+  "rank": 185,
+  "low_ads": false
  },
  {
   "id": "your-obby-size",
@@ -1570,7 +1690,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/9b79b5482ccd43fd9cab8338400abe8c?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 187
+  "rank": 187,
+  "low_ads": false
  },
  {
   "id": "hexa-master",
@@ -1583,7 +1704,8 @@
   "icon": "https://static.playgama.com/p-img/pg/hexa-master/icon/cf15d83d446745c88e5f197ae9fb6614?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 188
+  "rank": 188,
+  "low_ads": false
  },
  {
   "id": "needle-rush",
@@ -1596,7 +1718,8 @@
   "icon": "https://static.playgama.com/p-img/pg/needle-rush/icon/3e9fab76da084c809a34056f8569acbd?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 192
+  "rank": 192,
+  "low_ads": false
  },
  {
   "id": "millionaire-life",
@@ -1609,7 +1732,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/85202df2d36d4ef6b18074ec806915b1?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 193
+  "rank": 193,
+  "low_ads": false
  },
  {
   "id": "1-wings-escape",
@@ -1622,7 +1746,8 @@
   "icon": "https://static.playgama.com/p-img/pg/1-wings-escape/icon/f9a4c56cf48145818c9e06023d97ba7d?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 195
+  "rank": 195,
+  "low_ads": false
  },
  {
   "id": "popping-candies",
@@ -1635,7 +1760,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-20/icon/b4e02cf5b16be4ba8aa2f90ce3728fd1be867958bd81bffa2ffc98f5c7339f1e?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 196
+  "rank": 196,
+  "low_ads": false
  },
  {
   "id": "bubble-word-jam",
@@ -1648,7 +1774,8 @@
   "icon": "https://static.playgama.com/p-img/pg/bubble-word-jam/icon/6ff9abd4eda0452db593f2c4880a290b?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 197
+  "rank": 197,
+  "low_ads": false
  },
  {
   "id": "jewel-coloring",
@@ -1661,7 +1788,8 @@
   "icon": "https://static.playgama.com/p-img/pg/jewel-coloring/icon/0ffef22b3b654b6aa43fc1a182bccb71?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 199
+  "rank": 199,
+  "low_ads": false
  },
  {
   "id": "voxplode-destruction-sim",
@@ -1674,7 +1802,8 @@
   "icon": "https://static.playgama.com/p-img/pg/voxplode-destruction-sim/icon/e0d402ef4cd741839e2a1c6e22297676?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 200
+  "rank": 200,
+  "low_ads": false
  },
  {
   "id": "hexa-master-3d-sort-puzzle",
@@ -1687,7 +1816,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-121523/icon/4e2ec0bc75dbc19af27f6dc2f63d36abefc747f6d8b2b0c14ca7e01e3be3f7be?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 201
+  "rank": 201,
+  "low_ads": false
  },
  {
   "id": "soccerlat-3d-football-online",
@@ -1700,7 +1830,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/c687d38d83bd4a03ac0fe8c342bb0885?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 202
+  "rank": 202,
+  "low_ads": false
  },
  {
   "id": "bmg-ragdoll-car-race",
@@ -1713,7 +1844,8 @@
   "icon": "https://static.playgama.com/p-img/pg/bmg-ragdoll-car-race/icon/57edfa547b824421ae04689a51e59c68?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 203
+  "rank": 203,
+  "low_ads": false
  },
  {
   "id": "arrows-dream-home-design",
@@ -1726,7 +1858,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/ea398ea0abf54dc6a7c545778cb37a0d?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 206
+  "rank": 206,
+  "low_ads": false
  },
  {
   "id": "save-the-pets-draw-to-save",
@@ -1739,7 +1872,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-121307/icon/158191068f6137ee872fca9e2d67c298f74e9e5ca8f6af9c68d063d06497f366?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 207
+  "rank": 207,
+  "low_ads": false
  },
  {
   "id": "ragdoll-soccer",
@@ -1752,7 +1886,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/b1a8f41cafe14f50b3de9b6cfb6bd3da?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 208
+  "rank": 208,
+  "low_ads": false
  },
  {
   "id": "obby-steal-an-egg--the-great-escape",
@@ -1765,7 +1900,8 @@
   "icon": "https://static.playgama.com/p-img/pg/obby-steal-an-egg-the-great-escape/icon/8090f136e9ed4649a7cef63b81173671?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 209
+  "rank": 209,
+  "low_ads": false
  },
  {
   "id": "candy-mahjong-3d",
@@ -1778,7 +1914,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-121269/icon/b737701b7b3068833a29a4d75c9e157267ef31ce15e12258703bc1ec82a61e37?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 210
+  "rank": 210,
+  "low_ads": false
  },
  {
   "id": "hole-eats-all-eat-them-all",
@@ -1791,7 +1928,8 @@
   "icon": "https://static.playgama.com/p-img/pg/hole-eats-all-eat-them-all/icon/a6b97910da2e48b29807dfe13b0c17ce?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 211
+  "rank": 211,
+  "low_ads": false
  },
  {
   "id": "idle-train-empire",
@@ -1804,7 +1942,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-21/icon/8523d36954b2e460bfe830bee76aa829f89daf7ad25815817177bd4056fe43c7?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 212
+  "rank": 212,
+  "low_ads": false
  },
  {
   "id": "obby-climb-and-slide",
@@ -1817,7 +1956,8 @@
   "icon": "https://static.playgama.com/p-img/pg/obby-climb-and-slide/icon/3f99d68051254240ad9c1843ed2d1439?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 215
+  "rank": 215,
+  "low_ads": false
  },
  {
   "id": "epic-empire-tower-defense",
@@ -1830,7 +1970,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-121001/icon/8c2323d06e11c1f8e0c1891f691f895322136b8293eaa158858a6363142e43ce?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 216
+  "rank": 216,
+  "low_ads": false
  },
  {
   "id": "pixel-color-quest",
@@ -1843,7 +1984,8 @@
   "icon": "https://static.playgama.com/p-img/pg/icon/2ed97d133fc04304b0a45efa0538a154?width=256",
   "portrait": true,
   "landscape": false,
-  "rank": 216
+  "rank": 216,
+  "low_ads": false
  },
  {
   "id": "car-smash-simulator-crash--tune",
@@ -1856,7 +1998,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-110845/icon/62ed775047c748c41102f35f4abf686d0e97cc4ff3e56ec7985aa381603c3686?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 218
+  "rank": 218,
+  "low_ads": false
  },
  {
   "id": "the-aesthetic-world-of-obby",
@@ -1869,7 +2012,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-119873/icon/81f14f85060690e150076ce73eb2f876e323c3306972cfb76f412d765948edc8?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 219
+  "rank": 219,
+  "low_ads": false
  },
  {
   "id": "mega-parkour-obby-escape-run",
@@ -1882,7 +2026,8 @@
   "icon": "https://static.playgama.com/p-img/pg/mega-parkour-obby-escape-run/icon/d796d3ca7a414884a6184d252c4d88db?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 221
+  "rank": 221,
+  "low_ads": false
  },
  {
   "id": "rooftop-run",
@@ -1895,7 +2040,8 @@
   "icon": "https://static.playgama.com/p-img/pg/rooftop-run/icon/a2a0c57c3ca048b281ac5dde96516ddb?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 226
+  "rank": 226,
+  "low_ads": true
  },
  {
   "id": "crowd-titan",
@@ -1908,7 +2054,8 @@
   "icon": "https://static.playgama.com/p-img/pg/crowd-titan/icon/55d5f616289049b6aeb653bce98a9a53?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 277
+  "rank": 277,
+  "low_ads": false
  },
  {
   "id": "football-free-kick",
@@ -1921,7 +2068,8 @@
   "icon": "https://static.playgama.com/p-img/pg/football-free-kick/icon/7f94bb48b35449f6a09ecbe12d46201c?width=256",
   "portrait": true,
   "landscape": true,
-  "rank": 308
+  "rank": 308,
+  "low_ads": false
  },
  {
   "id": "eggy-car",
@@ -1934,7 +2082,8 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-115698/icon/35b4d25c2af813ba7ece6e439a62327fe52d27dc70a303f570bb88fc45d8026b?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 363
+  "rank": 363,
+  "low_ads": false
  },
  {
   "id": "grow-empire",
@@ -1947,6 +2096,63 @@
   "icon": "https://static.playgama.com/p-img/pg/backfill/game-114501/icon/e7cf695099b4ad90cca0d38564c47de64fac0f4be0d5d5b1915d61a7b8203003?width=256",
   "portrait": false,
   "landscape": true,
-  "rank": 378
+  "rank": 378,
+  "low_ads": false
+ },
+ {
+  "id": "chicken-merge",
+  "title": "Chicken Merge",
+  "sub_ar": "ادمج الدجاج ودافع",
+  "sub_en": "Merge and defend",
+  "cat": "strategy",
+  "url": "https://chickenmerge.io/export",
+  "image": "https://static.playgama.com/p-img/pg/chicken-merge/big-preview/d377910396884919abf84d8d1f6f3d31?width=448",
+  "icon": "https://static.playgama.com/p-img/pg/backfill/game-115326/icon/8370d2941d8b76348f7754a2ba516e71580af7697d011d8f644cd3d5944a1a81?width=256",
+  "portrait": false,
+  "landscape": true,
+  "rank": 585,
+  "low_ads": true
+ },
+ {
+  "id": "penalty-shooter",
+  "title": "Penalty Shooter",
+  "sub_ar": "ضربات جزاء",
+  "sub_en": "Penalty kicks",
+  "cat": "sport",
+  "url": "https://penalty-shooter.hammerplay.com/export",
+  "image": "https://static.playgama.com/p-img/pg/penalty-shooter/big_preview/8c95d6c82b0d42d3856005a382b61439?width=448",
+  "icon": "https://static.playgama.com/p-img/pg/penalty-shooter/icon/c31cf51e64594ee9b10949a00874ba29?width=256",
+  "portrait": true,
+  "landscape": true,
+  "rank": 805,
+  "low_ads": true
+ },
+ {
+  "id": "fun-fishing",
+  "title": "Fun Fishing",
+  "sub_ar": "صيد سمك",
+  "sub_en": "Fishing",
+  "cat": "sim",
+  "url": "https://fishitgame.io/export",
+  "image": "https://static.playgama.com/p-img/pg/fun-fishing/big-preview/fe74b009786b46f99392365ef040eb53?width=448",
+  "icon": "https://static.playgama.com/p-img/pg/backfill/game-118341/icon/2c4ccc662abc20f8f7f126b5522b2f42a3a7618fa499a172dfeaad62bbf987a7?width=256",
+  "portrait": false,
+  "landscape": true,
+  "rank": 1334,
+  "low_ads": true
+ },
+ {
+  "id": "grow-a-garden-3d",
+  "title": "Grow a Garden 3D",
+  "sub_ar": "ازرع حديقتك",
+  "sub_en": "Grow your garden",
+  "cat": "sim",
+  "url": "https://growagarden3d.io/export",
+  "image": "https://static.playgama.com/p-img/pg/grow-a-garden-3d/big-preview/4490fd3426ca4715880a8396a4725b4a?width=448",
+  "icon": "https://static.playgama.com/p-img/pg/backfill/game-115614/icon/3bf6174db55a52b559c925ece310db3a55577be38226fe8ba7cadbf2ea48fd05?width=256",
+  "portrait": false,
+  "landscape": true,
+  "rank": 1460,
+  "low_ads": true
  }
 ]

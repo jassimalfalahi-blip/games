@@ -24,20 +24,22 @@ let games=[],cat="",q="";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const link=g=>"play.html?id="+encodeURIComponent(g.id);
-const tile=g=>`<a class="tile" href="${link(g)}"><img loading="lazy" src="${esc(g.icon||g.image)}" alt=""><b>${esc(g.title)}</b><span>${esc(g.sub_ar)}</span></a>`;
+const tile=g=>`<a class="tile" href="${link(g)}"><div class="pic"><img loading="lazy" src="${esc(g.icon||g.image)}" alt="">${g.low_ads?'<i class="low">🔕 إعلانات أقل</i>':""}</div><b>${esc(g.title)}</b><span>${esc(g.sub_ar)}</span></a>`;
 const banner=g=>`<a class="banner" href="${link(g)}"><img src="${esc(g.image)}" alt=""><div class="cap"><b>${esc(g.title)}</b><span>${esc(g.sub_ar)}</span></div></a>`;
 function render(){
   $("#chips").innerHTML=CATS.map(([k,n])=>`<button class="chip${k===cat?" on":""}" data-k="${k}">${n}</button>`).join("");
   const s=q.trim().toLowerCase();
   if(s||cat){
-    const list=games.filter(g=>(!cat||g.cat===cat)&&(!s||g.title.toLowerCase().includes(s)||g.sub_ar.includes(s)));
+    const list=[...games].sort((a,b)=>(b.low_ads-a.low_ads)||(a.rank-b.rank)).filter(g=>(!cat||g.cat===cat)&&(!s||g.title.toLowerCase().includes(s)||g.sub_ar.includes(s)));
     $("#main").innerHTML=list.length?`<h2>${s?"نتائج البحث":CATS.find(c=>c[0]===cat)[1]}</h2><div class="grid">${list.map(tile).join("")}</div>`:"<h2>ما لقينا شي</h2>";
     return;
   }
-  let h=`<h2>🔥 الأشهر الحين</h2><div class="row">${games.slice(0,6).map(banner).join("")}</div>`;
+  const low=games.filter(g=>g.low_ads);
+  let h=low.length?`<h2>🔕 إعلانات أقل</h2><div class="row">${low.map(tile).join("")}</div>`:"";
+  h+=`<h2>🔥 الأشهر الحين</h2><div class="row">${games.slice(0,6).map(banner).join("")}</div>`;
   h+=`<h2>الأكثر لعباً</h2><div class="row">${games.slice(0,12).map(tile).join("")}</div>`;
   h+=`<h2>📱 تنلعب والجوال عمودي</h2><div class="row">${games.filter(g=>g.portrait).map(tile).join("")}</div>`;
-  for(const [k,n] of CATS.slice(1)){const l=games.filter(g=>g.cat===k);if(l.length)h+=`<h2>${n}</h2><div class="row">${l.map(tile).join("")}</div>`;}
+  for(const [k,n] of CATS.slice(1)){const l=games.filter(g=>g.cat===k).sort((a,b)=>(b.low_ads-a.low_ads)||(a.rank-b.rank));if(l.length)h+=`<h2>${n}</h2><div class="row">${l.map(tile).join("")}</div>`;}
   $("#main").innerHTML=h;
 }
 $("#chips").onclick=e=>{const b=e.target.closest(".chip");if(b){cat=b.dataset.k;render();scrollTo(0,0)}};
