@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>العب</title>
+<script src="config.js"></script>
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:system-ui,Tahoma,sans-serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+#back{position:fixed;top:8px;right:8px;z-index:3;width:36px;height:36px;border-radius:50%;background:#0008;color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:16px}
+#msg{color:#fff;text-align:center;padding-top:40vh}
+</style>
+</head>
+<body>
+<a id="back" href="index.html" aria-label="رجوع">✕</a>
+<div id="msg">…</div>
+<script>
+const id=new URLSearchParams(location.search).get("id");
+fetch("games.json").then(r=>r.json()).then(list=>{
+  const g=list.find(x=>x.id===id);
+  if(!g){document.getElementById("msg").textContent="اللعبة مو موجودة";return;}
+  document.title=g.title;
+  let url=g.url;
+  const clid=(window.SITE&&SITE.clid||"").trim();
+  if(clid) url+=(url.includes("?")?"&":"?")+"clid="+encodeURIComponent(clid);
+  const f=document.createElement("iframe");
+  f.src=url; f.allow="autoplay; fullscreen; gamepad; clipboard-write"; f.allowFullscreen=true;
+  document.getElementById("msg").remove(); document.body.appendChild(f);
+});
+// داخل التطبيق: نخفي زر الرجوع (التطبيق عنده زره)
+if(new URLSearchParams(location.search).get("app")==="1") document.getElementById("back").style.display="none";
+</script>
+</body>
+</html>

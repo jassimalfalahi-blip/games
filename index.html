@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ألعاب مجانية</title>
+<meta name="description" content="ألعاب مجانية تنلعب من المتصفح بدون تحميل: ألغاز، سباق، رياضة، أكشن وأكثر.">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1 id="title">ألعاب مجانية<small id="count"></small></h1>
+    <input id="q" type="search" placeholder="دوّر لعبة…">
+  </div>
+  <div class="chips" id="chips"></div>
+</header>
+<main id="main"></main>
+<footer>الألعاب مقدّمة من Playgama · <a href="privacy.html">الخصوصية</a></footer>
+<script>
+const CATS=[["","الكل"],["obby","أوبي ومغامرات 3D"],["action","أكشن"],["race","سباق"],["sport","رياضة"],["puzzle","ألغاز وتفكير"],["strategy","استراتيجية"],["sim","محاكاة"]];
+let games=[],cat="",q="";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const link=g=>"play.html?id="+encodeURIComponent(g.id);
+const tile=g=>`<a class="tile" href="${link(g)}"><img loading="lazy" src="${esc(g.icon||g.image)}" alt=""><b>${esc(g.title)}</b><span>${esc(g.sub_ar)}</span></a>`;
+const banner=g=>`<a class="banner" href="${link(g)}"><img src="${esc(g.image)}" alt=""><div class="cap"><b>${esc(g.title)}</b><span>${esc(g.sub_ar)}</span></div></a>`;
+function render(){
+  $("#chips").innerHTML=CATS.map(([k,n])=>`<button class="chip${k===cat?" on":""}" data-k="${k}">${n}</button>`).join("");
+  const s=q.trim().toLowerCase();
+  if(s||cat){
+    const list=games.filter(g=>(!cat||g.cat===cat)&&(!s||g.title.toLowerCase().includes(s)||g.sub_ar.includes(s)));
+    $("#main").innerHTML=list.length?`<h2>${s?"نتائج البحث":CATS.find(c=>c[0]===cat)[1]}</h2><div class="grid">${list.map(tile).join("")}</div>`:"<h2>ما لقينا شي</h2>";
+    return;
+  }
+  let h=`<h2>🔥 الأشهر الحين</h2><div class="row">${games.slice(0,6).map(banner).join("")}</div>`;
+  h+=`<h2>الأكثر لعباً</h2><div class="row">${games.slice(0,12).map(tile).join("")}</div>`;
+  h+=`<h2>📱 تنلعب والجوال عمودي</h2><div class="row">${games.filter(g=>g.portrait).map(tile).join("")}</div>`;
+  for(const [k,n] of CATS.slice(1)){const l=games.filter(g=>g.cat===k);if(l.length)h+=`<h2>${n}</h2><div class="row">${l.map(tile).join("")}</div>`;}
+  $("#main").innerHTML=h;
+}
+$("#chips").onclick=e=>{const b=e.target.closest(".chip");if(b){cat=b.dataset.k;render();scrollTo(0,0)}};
+$("#q").oninput=e=>{q=e.target.value;render()};
+if(window.SITE){document.title=SITE.name;$("#title").firstChild.textContent=SITE.name;}
+fetch("games.json").then(r=>r.json()).then(d=>{games=d.filter(g=>!g.hidden).sort((a,b)=>a.rank-b.rank);$("#count").textContent=games.length+" لعبة مجانية · بدون تحميل";render()});
+</script>
+</body>
+</html>
